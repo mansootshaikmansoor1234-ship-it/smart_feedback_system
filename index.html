@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart Feedback System</h2>
+
+    <form id="form">
+
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="email" placeholder="Enter Email">
+
+        <select id="category" onchange="loadQuestions()">
+            <option value="">Select Category</option>
+            <option value="website">Website</option>
+            <option value="service">Service</option>
+            <option value="support">Support</option>
+        </select>
+
+        <!-- Dynamic Questions -->
+        <div id="questions"></div>
+
+        <textarea id="message" placeholder="Additional comments"></textarea>
+
+        <button type="submit">Submit</button>
+
+        <p id="error"></p>
+        <p id="success"></p>
+    </form>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">✅ Submission Successful!</div>
+
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <button onclick="exportData()">📤 Export Data</button>
+
+    <h3>Feedback History</h3>
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchData()">
+    <div id="history"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
